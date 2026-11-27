@@ -31,6 +31,10 @@ A native Windows desktop app for [Codex](https://github.com/openai/codex). Codex
 
 WSL 2 and Codex CLI 0.166.0.
 
+## Open source
+
+OpenCodex will be fully open source soon.
+
 ## Feedback
 
 Found a problem or have an idea? [Open an issue](https://github.com/HppZ/opencodex-rel/issues).

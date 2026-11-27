@@ -31,6 +31,10 @@
 
 需要 WSL 2 和 Codex CLI 0.166.0。
 
+## 开源说明
+
+不久后将完全开源。
+
 ## 反馈
 
 遇到问题或有想法，欢迎[提 Issue](https://github.com/HppZ/opencodex-rel/issues)。
