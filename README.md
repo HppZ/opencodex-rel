@@ -29,7 +29,7 @@ A native Windows desktop app for [Codex](https://github.com/openai/codex). Codex
 
 ## Requirements
 
-WSL 2 and Codex CLI 0.166.0.
+WSL 2 and Codex CLI 0.174.0.
 
 ## Open source
 
