@@ -1,4 +1,9 @@
-# OpenCodex
+<h1>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="images/logo-dark.png">
+    <img alt="OpenCodex" src="images/logo-light.png" width="260">
+  </picture>
+</h1>
 
 [![Latest release](https://img.shields.io/github/v/release/HppZ/opencodex-rel)](https://github.com/HppZ/opencodex-rel/releases/latest) [![Downloads](https://img.shields.io/github/downloads/HppZ/opencodex-rel/total)](https://github.com/HppZ/opencodex-rel/releases) ![Platform: Windows](https://img.shields.io/badge/platform-Windows-0078D4)
 
