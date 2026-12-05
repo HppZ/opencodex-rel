@@ -11,6 +11,8 @@ English | [简体中文](README.zh-CN.md)
 
 A native Windows desktop app for [Codex](https://github.com/openai/codex). Codex keeps running in WSL. OpenCodex gives it a fast, GPU-rendered window on Windows, with every project, conversation and account in one place.
 
+OpenCodex will be fully open source soon. Found a problem or have an idea? [Open an issue](https://github.com/HppZ/opencodex-rel/issues).
+
 ![Every message you sent is listed in the side panel: click one to jump back to it while Codex keeps working](images/hero.png)
 
 ![The same view in the dark theme](images/hero-dark.png)
@@ -35,11 +37,3 @@ A native Windows desktop app for [Codex](https://github.com/openai/codex). Codex
 ## Requirements
 
 WSL 2 and Codex CLI 0.174.0.
-
-## Open source
-
-OpenCodex will be fully open source soon.
-
-## Feedback
-
-Found a problem or have an idea? [Open an issue](https://github.com/HppZ/opencodex-rel/issues).

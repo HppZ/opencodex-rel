@@ -11,6 +11,8 @@
 
 [Codex](https://github.com/openai/codex) 的 Windows 原生桌面客户端。Codex 照常运行在 WSL 里，OpenCodex 在 Windows 上给它一个快速、GPU 绘制的窗口，所有项目、会话和账号都在一处。
 
+不久后将完全开源。遇到问题或有想法，欢迎[提 Issue](https://github.com/HppZ/opencodex-rel/issues)。
+
 ![你发过的每条消息都列在侧边面板里，点一下就跳回去，Codex 照常工作](images/hero.png)
 
 ![深色主题下的同一界面](images/hero-dark.png)
@@ -35,11 +37,3 @@
 ## 使用要求
 
 需要 WSL 2 和 Codex CLI 0.174.0。
-
-## 开源说明
-
-不久后将完全开源。
-
-## 反馈
-
-遇到问题或有想法，欢迎[提 Issue](https://github.com/HppZ/opencodex-rel/issues)。
